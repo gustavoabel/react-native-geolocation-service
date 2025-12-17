@@ -47,6 +47,7 @@ func locationToDict(_ location: CLLocation) -> [String: Any] {
       "speed": location.speed
     ],
     "timestamp": location.timestamp.timeIntervalSince1970 * 1000 // ms
+    "mocked": location.sourceInformation?.isSimulatedBySoftware ?? false,
   ]
 }
 
